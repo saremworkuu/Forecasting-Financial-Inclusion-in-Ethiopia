@@ -1,0 +1,34 @@
+field_name,code_value,description
+record_type,observation,Measured numeric or categorical observation row
+record_type,event,Time-stamped policy market or infrastructure event
+record_type,impact_link,Modeled relationship connecting event to indicator
+record_type,target,Official policy target or benchmark
+pillar,access,Financial inclusion access dimension
+pillar,usage,Financial inclusion usage dimension
+pillar,enabler,Infrastructure or ecosystem enabler dimension
+category,policy,Government or regulator strategy policy and directive event
+category,product_launch,Product or service launch event
+category,infrastructure,Infrastructure deployment or acceptance expansion
+category,market_entry,New operator market entry event
+category,regulatory,Licensing or regulatory approval event
+source_type,survey,Household or demand-side survey source
+source_type,operator,Mobile money telecom or switch operator publication
+source_type,government,Government department publication
+source_type,regulator,Regulatory institution publication
+source_type,data_portal,Official open data portal download
+source_type,study,Academic or policy study source
+source_type,mixed,Derived estimate using multiple sources
+source_type,derived,Constructed estimate not directly observed
+source_type,policy_note,Policy statement or target note
+confidence,high,Strong direct source and low ambiguity
+confidence,medium,Useful source with moderate ambiguity
+confidence,low,Proxy estimate high uncertainty
+impact_direction,positive,Expected to increase the linked indicator
+impact_direction,negative,Expected to decrease the linked indicator
+impact_direction,neutral,No material directional effect
+unit,percent,Percentage points or percent values
+unit,million_accounts,Value in millions of accounts
+unit,million_people,Value in millions of people
+unit,count_per_100k,Count per 100000 adults
+unit,thousand_points,Count in thousands of points or merchants
+unit,ratio,Dimensionless ratio value
