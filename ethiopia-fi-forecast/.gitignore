@@ -1,0 +1,24 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data outputs and models
+models/*
+!models/.gitkeep
+reports/figures/*
+!reports/figures/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
